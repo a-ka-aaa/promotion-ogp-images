@@ -28,6 +28,7 @@ GitHubの `raw` URL はそのまま画像として配信されるため、
 | :--- | :--- | :--- |
 | 企画 | `2days` | 2DAYSライブセミナー |
 | 企画 | `sm5` | 売れる自分を作る5日間セールスマインドプログラム |
+| 企画 | `taikenkai` | 魔法の45分セールステンプレート 1day無料体験会 |
 | 用途 | `ogp` | リンクプレビュー用（OGP。推奨は1200×630） |
 | 用途 | `cta` | 投稿用（次の動作を促す帯つき） |
 | 用途 | `archive` | アーカイブ配信で使う画像 |
@@ -39,6 +40,7 @@ GitHubの `raw` URL はそのまま画像として配信されるため、
 
 | ファイル | 何用か | 使っている場所 | サイズ | 状態 |
 | :--- | :--- | :--- | :--- | :--- |
+| [`taikenkai-ogp.jpg`](https://raw.githubusercontent.com/a-ka-aaa/promotion-ogp-images/main/taikenkai-ogp.jpg) | 1day無料体験会LPのOGP画像（2026-11-26 差し替えのヘッダー「集客やセールスに伸び悩む女性起業家の方へ」のPC版を1200×630にしたもの） | 体験会LP4本（ハウス・アドベート・野川さん・渡邊さん）の `og:image` | 1200×630 | 本番 |
 | [`2days-ogp.jpg`](https://raw.githubusercontent.com/a-ka-aaa/promotion-ogp-images/main/2days-ogp.jpg) | 2DAYSライブセミナーLPのOGP画像 | 2DAYSライブセミナー申込ページ（`raw_html` 版3ページを含む）の `meta_og_image` | 3198×1555 | 本番 |
 | [`sm5-program-ogp.jpg`](https://raw.githubusercontent.com/a-ka-aaa/promotion-ogp-images/main/sm5-program-ogp.jpg) | 5日間プログラムのタイトル画像（文字の追加なし） | OGP用・オープンチャットへの投稿用 | 1200×630 | 本番 |
 | [`sm5-program-cta.jpg`](https://raw.githubusercontent.com/a-ka-aaa/promotion-ogp-images/main/sm5-program-cta.jpg) | 5日間プログラムのオプチャ投稿用（CTA帯つき・**採用**） | 9月回オープンチャットへの投稿 | 1731×1077 | 本番 |
